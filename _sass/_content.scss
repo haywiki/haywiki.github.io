@@ -44,6 +44,7 @@
   }
 
   img {
+    box-sizing: border-box;
     padding: .25rem;
     border: 1px solid $grey-color-light;
     border-radius: .375rem;
@@ -76,6 +77,13 @@
     color: color.adjust($text-color, $lightness: 18%);
     border-collapse: collapse;
     border: 1px solid $grey-color-light;
+
+    @media #{$breakpoint-xs-only} {
+      display: block;
+      overflow-x: auto;
+      border: 0;
+    }
+
     tr {
       &:nth-child(even) {
         background-color: color.adjust($grey-color-light, $lightness: 6%);
