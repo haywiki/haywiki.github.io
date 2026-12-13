@@ -7,7 +7,6 @@ display_toc: false
 ## Дохлые
 
 - <i class="fa-brands fa-telegram"></i> [Армения с детьми](https://t.me/kids_am)
-- <i class="fa-brands fa-telegram"></i> [Ереван дети - чат родителей](https://t.me/erevan_deti)
 - <i class="fa-brands fa-telegram"></i> [Настя, это где?](https://t.me/nastyawhere)
 - <i class="fa-brands fa-telegram"></i> [Intelligence Music Yerevan](https://t.me/intelligencemusicyerevan) — сообщество профессиональных музыкантов: общение и анонсы выступлений.
 - <i class="fa-brands fa-telegram"></i> [Настолки в Ереване](https://t.me/boardgames_yerevan) — анонсы настольных (и не только) игр
@@ -21,7 +20,6 @@ display_toc: false
 - <i class="fa-brands fa-telegram"></i> [Поиск жилья в Ереване](https://t.me/royalhouseyerevan)
 - <i class="fa-brands fa-telegram"></i> [Ереван - Аренда - Можно с животными!](https://t.me/yerealty_pets)
 - <i class="fa-brands fa-telegram"></i> [Урбанисты Еревана](https://t.me/UrbanYerevan)
-- <i class="fa-brands fa-telegram"></i> [Малатия и соседи](https://t.me/malatiaisosedi)
 - <i class="fa-brands fa-telegram"></i> [Аренда квартир в Ереване🏠](https://t.me/GreenHouseTel)
 - <i class="fa-brands fa-telegram"></i> [Ивенты мероприятия в Ереване](https://t.me/eventsofyerevan)
 - <i class="fa-brands fa-telegram"></i> [Moving to Armenia](https://t.me/relocatearmenia)
@@ -54,6 +52,8 @@ display_toc: false
 
 ### Слишком спамные
 
+- <i class="fa-brands fa-telegram"></i> [АРМЕНИЯ объявления барахолка работа](https://t.me/armeniya_avito)
+- 🔗 [barakhlo.online](https://barakhlo.online/)
 - <i class="fa-brands fa-telegram"></i> [Гид по Еревану Новости-Армения](https://t.me/guideyerevan)
 - <i class="fa-brands fa-telegram"></i> [Карты, Визы, Два гражданства 💳🌐](https://t.me/cards_residents_2citizenships)
 - <i class="fa-brands fa-telegram"></i> [Ереван чат WomanChat](https://t.me/erevan_woman)
@@ -87,3 +87,24 @@ display_toc: false
 ### Удалены
 
 - **+37496354825 Ерванд** — сантехнические работы: монтаж водоснабжение, котлов, отопления.
+- <i class="fa-brands fa-telegram"></i> [Идите лесом](https://t.me/iditelesom_info_bot)
+- <i class="fa-brands fa-telegram"></i> [Твёрдый знак](https://t.me/tverdeey_znak)
+- <i class="fa-brands fa-telegram"></i> [Вместе — Армения](https://t.me/Vmeste_Armenia)
+- <i class="fa-brands fa-telegram"></i> [FINARM](https://t.me/finarm_am)
+- 🔗 [poputi.am](https://poputi.am/)
+- <i class="fa-brands fa-telegram"></i> [Покупка недвижимости и домовладение в Армении](https://t.me/+j0SJzL4Cy8JiMjhi)
+- <i class="fa-brands fa-telegram"></i> [Аренда жилья в Ереване](https://t.me/jilyoerevan35) — объявления в основном дублируют Armrelo.
+- <i class="fa-brands fa-telegram"></i> [Переезд в Армению — поиск жилья](https://t.me/relocationArmenia) — на момент проверки все объявления в выборке были от одного автора.
+
+## Чаты для повторной проверки
+
+На 14 декабря 2026 года в каждом из этих чатов было меньше 200 участников. Когда участников станет 200 или больше, стоит проверить активность чата и количество спама.
+
+- <i class="fa-brands fa-telegram"></i> [Мобильная связь и интернет в Армении](https://t.me/am_telecoms) — 142
+- <i class="fa-brands fa-telegram"></i> [Своп в Шенгавите](https://t.me/swap_shengavit) — 47
+- <i class="fa-brands fa-telegram"></i> [Эребуни](https://t.me/erebuni_chat) — 12
+- <i class="fa-brands fa-telegram"></i> [Ищу соседа в Ванадзоре](https://t.me/room_vanadzor) — 142
+- <i class="fa-brands fa-telegram"></i> [Сад и огород в Ванадзоре](https://t.me/Vanadzorgarden) — 40
+- <i class="fa-brands fa-telegram"></i> [Переезжаю в Раздан](https://t.me/hrazdan2) — 100
+- <i class="fa-brands fa-telegram"></i> [Цахкадзор — жильё, услуги и объявления](https://t.me/tsahkadzor_chat) — 168
+- <i class="fa-brands fa-telegram"></i> [Малатия и соседи](https://t.me/malatiaisosedi) — 107

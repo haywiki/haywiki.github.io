@@ -83,6 +83,7 @@ layout: page
 - 💊 [med911.am](https://www.med911.am) — онлайн-аптека с доставкой
 - 💊 [alfapharm.am](https://alfapharm.am/ru/) — сеть аптек
 - 💊 [natalipharm.am](https://natalipharm.am/ru/) — сеть аптек
+- 💊 [Онлайн-аптеки в Ереване](https://t.me/medkartaerevan/45) — подборка аптек с доставкой
 {: class="list-emoji"}
 
 [//]: # (- 💊 [pharmacy.am]&#40;https://pharmacy.am&#41; — поиск по аптекам Армении)

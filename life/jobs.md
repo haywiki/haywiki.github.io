@@ -22,6 +22,7 @@ display_toc: false
 - [jobs.am](https://jobs.am)
 - [armacad.info](https://www.armacad.info/jobs/vacancies)
 - [job.banks.am](https://job.banks.am/am)
+- [HeadHunter](https://armenia.hh.ru/vacancies) — вакансии с фильтром по Армении.
 
 ## Telegram-каналы с вакансиями
 
@@ -30,6 +31,8 @@ display_toc: false
 - [АРМЕНИЯ работа - Ереван](https://t.me/armenia_rabota)
 - [Best Job in Armenia](https://t.me/bestjobinarmenia)
 - [Вакансии в Армении / Jobs in Armenia](https://t.me/jobs_inarmenia) — Сервис по поиску работы и сотрудников в Армении.
+- [Работа в Армении](https://t.me/jobsarm) — вакансии и резюме на русском языке.
+- [Arm Jobs](https://t.me/arm_jobs) — вакансии в Ереване и регионах Армении.
 
 ## О работе курьером в службах доставки (Яндекс, Меню, Глово)
 

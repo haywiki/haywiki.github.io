@@ -85,11 +85,13 @@ display_stale_warning: false
 
 ## Взаимопомощь иммигрантов
 
+- 🔗 [Хельсинкская гражданская ассамблея Ванадзора](https://hcav.am/en/feedback/) — контакты для юридических консультаций.
 - <i class="fa-brands fa-telegram"></i> [Автомобилисты в Армении](https://t.me/am_autoclub) — чат для переехавших в Армению автомобилистов.
 - <i class="fa-brands fa-telegram"></i> [Природоманы и любители грязного](https://t.me/+_CDEZDR_Fqg1Y2My) — чат любителей выездов на бездорожье.
 - <i class="fa-brands fa-telegram"></i> [Пограничный контроль](https://t.me/+yHACAsBxEXo4OGEy) — отчеты о пересечении границы РФ
 - <i class="fa-brands fa-telegram"></i> [Получение шенгенских виз в Армении](https://t.me/shengen_am)
 - <i class="fa-brands fa-telegram"></i> [Армения. Шенгенские визы](https://t.me/+ugu4XWmyacEyZGMy)
+- <i class="fa-brands fa-telegram"></i> [Снятие с воинского учёта России](https://t.me/rfexit) — информационная поддержка и обмен опытом.
 {: class="list-emoji"}
 
 [//]: # (- <i class="fa-brands fa-telegram"></i> [Ковчег Армения]&#40;https://t.me/+C8I5SyknObsyZTky&#41;)
@@ -114,6 +116,9 @@ display_stale_warning: false
 
 ## Банки, деньги, легализация, налоги
 
+- <i class="fa-brands fa-telegram"></i> [Армения: ВНЖ, банки, налоги](https://t.me/am_banking_and_residency) — [чат](https://t.me/am_banking_and_relocation_chat), [сайт](https://ponaehali.am/).
+- <i class="fa-brands fa-telegram"></i> [Гражданство РА после трёх лет постоянного проживания](https://t.me/andznagir)
+- <i class="fa-brands fa-telegram"></i> [Армения: незавершённые дела в РФ](https://t.me/am_ru_affairs_in_order) — обсуждение документов, банков, налогов и других дел в России.
 - 🔗 [rate.am](https://rate.am) — все курсы валют в банках и обменниках
 - <i class="fa-brands fa-telegram"></i> [Курс драма (МИР/Rate.am/SAS)](https://t.me/armeniaCurrency) — отслеживание курсов армянского драма и самых выгодных способов обмена валюты.
 - <i class="fa-brands fa-telegram"></i> [Банки в Армении](https://t.me/+s2_G3BHv0E4xNjNi)
@@ -121,8 +126,6 @@ display_stale_warning: false
 - <i class="fa-brands fa-telegram"></i> [Счета резидентов РФ за рубежом](https://t.me/+fVDnu0bGaqNiYTVi) ([канал](https://t.me/+RE0haAqcKiIyMmYy))
 - 📄 [Криптовалюты и крипто-обменники в Армении](../money/crypto.md)
 {: class="list-emoji"}
-
-[//]: # (- <i class="fa-brands fa-telegram"></i> [Армения: ВНЖ, банки, налоги]&#40;https://t.me/am_banking_and_residency&#41; — канал для переезжающих, развернутая информация и новости о легализации в Армении, работе с банками для переехавших, налогообложение и другие вопросы. У канала есть [чат]&#40;https://t.me/am_banking_and_relocation_chat&#41; для обсуждений.)
 
 </div>
 <div class="card">
@@ -140,6 +143,7 @@ display_stale_warning: false
 
 ## Медицина и аптеки
 
+- <i class="fa-brands fa-telegram"></i> [Медицина в Армении](https://t.me/armenianmedicine) — чат по медицинским вопросам.
 - 📄 [Медицина и аптеки в Армении](healthcare.md) — законы, скорая помощь, поликлиники, частные клиники, аптеки и прочее.
 {: class="list-emoji"}
 
@@ -156,8 +160,12 @@ display_stale_warning: false
 ## Объявления и вакансии
 
 - 🔗 [list.am](https://list.am/) — аналог Авито, крупнейшая площадка по жилью, продаже товаров и поиску работы.
-- <i class="fa-brands fa-telegram"></i> [АРМЕНИЯ объявления барахолка работа](https://t.me/armeniya_avito)
 - <i class="fa-brands fa-telegram"></i> [Барахолка в Армении](https://t.me/baraxolka_in_armenia)
+- <i class="fa-brands fa-telegram"></i> [Барахолка Ереван — личные вещи](https://t.me/baraholka_yerevan)
+- <i class="fa-brands fa-telegram"></i> [Ереван: объявления и барахолка](https://t.me/erevan5)
+- <i class="fa-brands fa-telegram"></i> [Барахолка Ереван](https://t.me/barakholholka)
+- <i class="fa-brands fa-telegram"></i> [swap.yerevan](https://t.me/look_what_i_swap_yerevan) — бесплатный обмен вещами.
+- <i class="fa-brands fa-telegram"></i> [Искатели на мусорках и апсайклинг в Ереване](https://t.me/yerevantreshers) — находки и повторное использование вещей.
 {: class="list-emoji"}
 
 Источники по поиску жилья и поиску работы вынесены на отдельные страницы:
@@ -187,6 +195,7 @@ display_stale_warning: false
 
 ## Отдых в Армении
 
+- <i class="fa-brands fa-telegram"></i> [Беспечный Ереван: анонсы](https://t.me/easygoing_yerevan) — события в Ереване и Армении.
 - <i class="fa-brands fa-telegram"></i> [Куда съездить в Армении?](https://t.me/+azIZSPnLs0oxOWZi) — найдите свой групповой тур на выходные или задайте вопрос по путешествиям в Армении.
 - <i class="fa-brands fa-telegram"></i> [Беспечный Ереван](https://t.me/jaunty_yerevan) — чат для поиска тусовальщиков, организации тусований и рекомендаций баров.
 - <i class="fa-brands fa-telegram"></i> [Urban ARMENIA](https://t.me/urbanarmenia) — нестандартные экскурсии.
@@ -201,8 +210,8 @@ display_stale_warning: false
 - <i class="fa-brands fa-telegram"></i> [VIDEO PRODUCTION YEREVAN](https://t.me/synthesisyerevan)
 - <i class="fa-brands fa-telegram"></i> [Фотографы - Видеографы (визажисты, стилисты, модели , ретушеры)](https://t.me/photographers_armenia_erevan)
 - <i class="fa-brands fa-telegram"></i> [Музыканты понаехавшие в Ереван](https://t.me/erevanmusic)
-- <i class="fa-brands fa-telegram"></i> [Rock Metal Yerevan](https://t.me/yerevanmetal) — Fans of rock & metal music in Yerevan, Armenia.
 - <i class="fa-brands fa-telegram"></i> [Мастер-классы по рисованию и не только в Армении](https://t.me/risovaniye_armeniya) — занятия по рисованию, лепке, вязанию и подобное.
+- <i class="fa-brands fa-telegram"></i> [Творцы Армения](https://t.me/creativityyarmenia) — сообщество творческих специалистов и вакансии.
 - 💃 [Танцы в Ереване](dancing.md) — WCS, танго, джаз, zouk, контемп и др.
 {: class="list-emoji"}
 
@@ -222,6 +231,8 @@ display_stale_warning: false
 - <i class="fa-brands fa-telegram"></i> [Место глины](https://t.me/mestoglini)
 - <i class="fa-brands fa-telegram"></i> [TRIGLINKI YEREVAN](https://t.me/triglinkiyerevan)
 - <i class="fa-brands fa-telegram"></i> [станция \| station](https://t.me/station_evn) — библиотека и мастерская
+- <i class="fa-brands fa-telegram"></i> [Банный клуб в Ереване](https://t.me/erevan_banya)
+- <i class="fa-brands fa-telegram"></i> [Go vegan, Armenia!](https://t.me/goveganarmenia) — чат веганов в Армении.
 {: class="list-emoji"}
 
 </div>
@@ -237,6 +248,7 @@ display_stale_warning: false
 
 ## Айтишники
 
+- <i class="fa-brands fa-telegram"></i> [Армения: айти-железки](https://t.me/am_hardware) — выбор, обслуживание и ремонт техники.
 - <i class="fa-brands fa-telegram"></i> [IT в Ереване](https://t.me/iterevan) — общение IT специалистов
 - <i class="fa-brands fa-telegram"></i> [Relogame Армения](https://t.me/relogame_armenia) — релокация специалистов из GameDev сферы
 - <i class="fa-brands fa-telegram"></i> [Hacker Embassy](http://t.me/hacker_embassy)
@@ -265,8 +277,27 @@ display_stale_warning: false
 </div>
 <div class="card">
 
+## Чаты районов Еревана
+
+- <i class="fa-brands fa-telegram"></i> [Арабкир](https://t.me/arabkirdistrict)
+- <i class="fa-brands fa-telegram"></i> [Ачапняк](https://t.me/ajapnyak_chat)
+- <i class="fa-brands fa-telegram"></i> [Давташен](https://t.me/davtashen)
+- <i class="fa-brands fa-telegram"></i> [Канакер-Зейтун](https://t.me/QanakerZeytunCommunity)
+- <i class="fa-brands fa-telegram"></i> [Шенгавит](https://t.me/shengavit_chat)
+{: class="list-emoji"}
+
+</div>
+<div class="card">
+
 ## Чаты по регионам
 
+- 🔗 [Гид по Ванадзору](https://etonawa.notion.site/3332f9074e57803491e5f2449cdd8480)
+- 🔗 [Гид по Цахкадзору и Раздану](https://torpid-eucalyptus-9ff.notion.site/afb23df52ff9463eb620ee4fc910aa30)
+- <i class="fa-brands fa-telegram"></i> [Русскоязычный Ванадзор](https://t.me/ru_vanadzor_ru)
+- <i class="fa-brands fa-telegram"></i> [Барахолка Ванадзора](https://t.me/vanadzorbaraholka)
+- <i class="fa-brands fa-telegram"></i> [Ванадзор по темам](https://t.me/vanadzor_reloc)
+- <i class="fa-brands fa-telegram"></i> [Life in Dilijan](https://t.me/lifeindilijan) — жизнь и события в Дилижане.
+- <i class="fa-brands fa-telegram"></i> [В Раздане](https://t.me/In_Hrazdan)
 - <i class="fa-brands fa-telegram"></i> [Переезд в Ванадзор](https://t.me/chatvanadzor)
 - <i class="fa-brands fa-telegram"></i> [Dilijan Care](https://t.me/Dilicare) встречи, инициативы, волонтерство и забота о городе 🌿
 - 🔗 [Дилижанский Notion](https://bit.ly/dilinotion) — полезные ссылки и материалы по жизни в Дилижане.
@@ -275,6 +306,7 @@ display_stale_warning: false
 
 ## Армянский язык
 
+- 🔗 [Armenian Virtual College (AVC)](https://www.avc-agbu.org/ru/departments/armenian-language/15) — онлайн-курсы армянского языка.
 - <i class="fa-brands fa-telegram"></i> [Armenian with Alyssa](https://t.me/armenian_with_alyssa) — о разговорном армянском языке.
 - <i class="fa-brands fa-telegram"></i> [Армянский язык](https://t.me/learnarmenianfrom0)
 - <i class="fa-brands fa-telegram"></i> [Армянский язык հայերեն @armeniam](https://t.me/armeniam)
@@ -285,12 +317,14 @@ display_stale_warning: false
 
 ## Благотворительность и активизм
 
+- <i class="fa-brands fa-telegram"></i> [Yerevan for People](https://t.me/yerevanforpeople) — городская среда, транспорт, воздух и озеленение.
+- <i class="fa-brands fa-telegram"></i> [Kanach Yerevan](https://t.me/make_yerevan_green_again) — озеленение Еревана.
 - <i class="fa-brands fa-telegram"></i> [Качество воздуха в Армении](https://t.me/ArmeniaAirQuality) — ежедневные сводки о качестве воздуха в Ереване и других городах Армении.
 - <i class="fa-brands fa-telegram"></i> [Green Green](https://t.me/greengreen_chat) — чат сообщества эко-активистов
 - <i class="fa-brands fa-telegram"></i> [Фонд ВИВА](https://t.me/VIVAFound) — оснащение больниц, реабилитация раненых, медикаменты беженцам, образовательные программы для врачей, социальные программы.
+- <i class="fa-brands fa-telegram"></i> [Кружочки помогают / Circles Help](https://t.me/+UqNaKQFst2xmYTAy) — благотворительные пробежки.
 - 🔗 [VOMA Center](https://www.voma.center/) — инвестиции в образование, сплоченность, подготовленность и гражданскую осознанность нации.
 - 🩸 [Донорство крови](https://blood.am/rus/blood-donors) — Ереван ул. Грачья Нерсисяна д. 7, с 9:00 до 12:30 (кроме выходных и праздников), [есть противопоказания](https://blood.am/rus/blood-donors/information).
-- <i class="fa-brands fa-telegram"></i> [Dopomoga.am](https://t.me/dopomoga_am_chat) — помощь Украинцам в Армении.
 - <i class="fa-brands fa-telegram"></i> [Armenian Military Portal](https://t.me/military_arm) — организовывает сбор средств и помощь солдатам Армении.
 - 🐕 🐈 [Помощь бродячим собакам и кошкам](../animals/index.md#stray)
 {: class="list-emoji"}
@@ -306,7 +340,7 @@ display_stale_warning: false
 - <i class="fa-brands fa-telegram"></i> [Министерство экономики](https://t.me/ministryofeconomyRA)
 - <i class="fa-brands fa-telegram"></i> [Министерство высокотехнологической промышленности](https://t.me/HTI_Armenia)
 - <i class="fa-brands fa-telegram"></i> [Министерство здравоохранения](https://t.me/s/MinistryofhealthofArmenia)
-- <i class="fa-brands fa-telegram"></i> [Министерство иностранных дел](https://t.me/MFAofArmenia)
+- <i class="fa-brands fa-telegram"></i> [Министерство иностранных дел](https://t.me/MFAITofArmenia)
 - <i class="fa-brands fa-telegram"></i> [Министерство обороны](https://t.me/mil_armenia)
 - <i class="fa-brands fa-telegram"></i> [Российско-Армянский университет](https://t.me/RAU_uni)
 - <i class="fa-brands fa-telegram"></i> [Национальный политехнический университет Армении (Политех)](https://t.me/polytech_am)

@@ -46,19 +46,16 @@ layout: page
 
 - [sosedi.network](https://sosedi.network): сервис для поиска соседей
 - [https://t.me/collivingarmenia](https://t.me/collivingarmenia)
-- [https://t.me/ColiveArmeniaChat](https://t.me/ColiveArmeniaChat)
+- [Coliving Armenia](https://t.me/ColiveArmeniaChat) — поиск соседей для совместной аренды жилья.
 - [TRIGLINKI YEREVAN](https://t.me/triglinkiyerevan) — коливинг в Ереване, Наири Зарьяна 72/1; бронь [@triglinkiyerevan1](https://t.me/triglinkiyerevan1), [сайт](https://triglinki.tilda.ws/)
 - [MIJ Factory](https://t.me/mij_factory) — старая фабрика в Туманяне; Instagram [mij.factory](https://www.instagram.com/mij.factory/), связь [@dmstrn](https://t.me/dmstrn)
 
 ### Чаты и группы по поиску жилья (в том числе риэлторы)
 
-- [https://t.me/armeniya_avito](https://t.me/armeniya_avito)
 - [https://t.me/armrelorealty](https://t.me/armrelorealty)
-- [https://t.me/relocationArmenia](https://t.me/relocationArmenia)
 - [https://t.me/standardrealty](https://t.me/standardrealty)
 - [https://t.me/rentarmenia](https://t.me/rentarmenia)
 - [https://t.me/peryerevan](https://t.me/peryerevan)
-- [https://t.me/jilyoerevan35](https://t.me/jilyoerevan35)
 
 ### Жилье в Ванадзоре
 

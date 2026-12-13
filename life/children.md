@@ -10,6 +10,9 @@ layout: page
 - <i class="fa-brands fa-telegram"></i> [Дети в Армении](https://t.me/detiarmeniya)
 - <i class="fa-brands fa-telegram"></i> [Русскоязычные школы в Армении](https://t.me/ru_schools_armenia)
 - <i class="fa-brands fa-telegram"></i> [Няни Еревана](https://t.me/nanny_yerevan)
+- <i class="fa-brands fa-telegram"></i> [Ереван дети — чат родителей](https://t.me/erevan_deti)
+- <i class="fa-brands fa-telegram"></i> [Родители детей с РАС и СДВГ](https://t.me/autism_ras_ru) — чат об обучении и реабилитации детей в Армении
+- <i class="fa-brands fa-telegram"></i> [Афиша Дети Ереван](https://t.me/AfishaDetiErevan) — канал с детскими событиями и мероприятиями
 {: class="list-emoji"}
 
 ## Детские сады

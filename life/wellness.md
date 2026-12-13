@@ -4,15 +4,17 @@ layout: page
 display_toc: false
 ---
 
-## Телеграм-чаты о спорте и активном отдыхе
+## Телеграм-чаты и каналы о спорте и активном отдыхе
 
-- <i class="fa-brands fa-telegram"></i> [Yerevan RUN](https://t.me/YerevanRun) — клуб бегунов Еревана и обсуждение занятий спортом в целом
+- <i class="fa-brands fa-telegram"></i> [Yerevan RUN](https://t.me/YerevanRun) — клуб бегунов Еревана и обсуждение занятий спортом в целом; [канал с анонсами забегов](https://t.me/YerevanRunNews)
 - <i class="fa-brands fa-telegram"></i> [Yerevan Bike Club](https://t.me/ybcChat) — клуб любителей велосипедов; [чаты, маршруты, мастерские и магазины](ybc.md) (по FAQ YBC)
-- <i class="fa-brands fa-telegram"></i> [Волейбол Ереван](https://t.me/volleybollerv)
+- <i class="fa-brands fa-telegram"></i> [Волейбол в Ереване](https://t.me/volley_yerevan) — чат для игр и тренировок по классическому и пляжному волейболу
+- <i class="fa-brands fa-telegram"></i> [Ереван баскет](https://t.me/+KQQXs4fGePBlYzZl) — баскетбольный чат
 - <i class="fa-brands fa-telegram"></i> [Скалолазные и треккинговые выходные](https://t.me/+GYYbq1WtoopiNGEy)
-- <i class="fa-brands fa-telegram"></i> [Спортивный Ереван](https://t.me/yerevan_sport)
+- <i class="fa-brands fa-telegram"></i> [Некоммерческое скалолазание Армения](https://t.me/ArmeniaClimbing) — чат любителей скалолазания для совместных выездов
+- <i class="fa-brands fa-telegram"></i> [Спортивный Ереван](https://t.me/Sport_Yerevan) — чат для совместных тренировок
 - <i class="fa-brands fa-telegram"></i> [Цахкадзор — катаемся](https://t.me/TsaghkadzorKataem) — кооперация для поездок на горнолыжный курорт Цахкадзор, поиск попутчиков и такси
-- <i class="fa-brands fa-telegram"></i> [Myler Resort Official Group](https://t.me/myler_community) — официальная группа горнолыжного курорта Myler
+- <i class="fa-brands fa-telegram"></i> [Myler Resort Official Group](https://t.me/myler_community) и [Myler Mountain Resort Chat](https://t.me/myler_chat) — чаты горнолыжного курорта Myler
 - <i class="fa-brands fa-telegram"></i> [Armenian camp](https://t.me/armeniancamp) — всесезонный лагерь активного досуга на Севане
 - <i class="fa-brands fa-telegram"></i> [We Hike](https://t.me/hikeam) — ходите в горы, чтобы стать лучше и увидеть настоящую Армению!
 - <i class="fa-brands fa-telegram"></i> [Открытые прогулки \| походы Ереван](https://t.me/open_walks_yerevan) — чат для анонсов и обсуждения совместных прогулок и походов; объединяют людей, которым интересны общение и природа; участие в мероприятиях бесплатное
