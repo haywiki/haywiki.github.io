@@ -88,6 +88,7 @@ use_map: true
 - ⚠️ [Ringo](https://yandex.ru/maps/org/ringo_ponchik/135925681028/) ул. Маргаряна, 4/2 (Малатия). Зайти сделать заказ можно, сидеть только на террасе.
 - [Sig & Chips](https://yandex.ru/maps/org/sig_chips/162463680667/) ул. Алека Манукяна, 12/1. Пускают с питомцами.
 - [Sorriso (Ераз Парк)](https://yandex.ru/maps/org/sorriso/214268701841/) шоссе Тбилисян, 1/7. Итальянское кафе, пет-френдли.
+- [Mij Coffee](https://yandex.com/maps/org/mij_kofi_shop/167453213637/) ул. Московян, 31/114. По [отзыву](https://t.me/dogfriendly_yerevan/120692), регулярно приходят с овчаркой. Бариста знают собаку, дают воду и лакомства.
 
 ### Дилижан
 
@@ -101,6 +102,7 @@ use_map: true
 - [Rolls](https://yandex.com/maps/org/rolls/75277327690/) ул. Мясникяна, 30Б. Фастфуд-кафе, пускают с собаками.
 - [Red Forest](https://yandex.com/maps/org/red_forest/202173211042/) ул. Саят-Новы, 46. Ресторан-бар, официально пет-френдли.
 - [Mosh](https://yandex.com/maps/org/mosh/108877500505/) ул. Гетапня, 2. Бар и спешелти кофейня (сезонный режим работы).
+- [Muraz Cafe & Cocktail Bar](https://yandex.com/maps/org/muraz_cafe_cocktail_bar/169260634394/) ул. Мясникяна. В октябре 2026 года были с собакой. По [отзыву](https://t.me/dogfriendly_yerevan/119000), принимают собак любого размера.
 
 ### Ванадзор
 
@@ -110,6 +112,7 @@ use_map: true
 ### Другие локации
 
 - [Овк Пандок](https://yandex.ru/maps/org/hovk_pandok/141588797765/) село Оганаван (над ущельем реки Касах, по пути к памятнику Алфавиту). Уличные беседки, собаке выносят воду.
+- [Oth Coffee & Roastery](https://yandex.com/maps/org/oth_specialty_coffee_roasters/111792879082/) Джрвеж, трасса Ереван — Гарни. По [отзыву](https://t.me/dogfriendly_yerevan/119290), собака сидела с хозяйкой за столом. Ограничения по размеру из одного визита неизвестны, уточните их заранее.
 
 ## Знаете еще места?
 

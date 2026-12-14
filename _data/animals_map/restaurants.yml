@@ -433,3 +433,21 @@
   address: г. Ванадзор, ул. Мясникяна, 90/2-3
   yandex_url: https://yandex.com/maps/org/boo_mountain_bike_park/26634366325/
   note: 'Спортивно-развлекательный парк с памп-треком и Boo Cafe, pet-friendly, на территории живут свои дружелюбные собаки'
+- name: Mij Coffee
+  lat: 40.186656
+  lng: 44.512891
+  address: Ереван, ул. Московян, 31/114
+  yandex_url: https://yandex.com/maps/org/mij_kofi_shop/167453213637/
+  note: 'Пускают с крупными собаками. Есть вода и лакомства.'
+- name: Oth Coffee & Roastery
+  lat: 40.183626
+  lng: 44.629198
+  address: Джрвеж, трасса Ереван — Гарни
+  yandex_url: https://yandex.com/maps/org/oth_specialty_coffee_roasters/111792879082/
+  note: 'Гости были с собакой за столом.'
+- name: Muraz Cafe & Cocktail Bar
+  lat: 40.738473
+  lng: 44.865720
+  address: Дилижан, ул. Мясникяна
+  yandex_url: https://yandex.com/maps/org/muraz_cafe_cocktail_bar/169260634394/
+  note: 'По отзыву, принимают собак любого размера.'
