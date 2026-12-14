@@ -13,23 +13,24 @@ use_map: true
 <div class="cards">
 <div class="card">
 
-### Grooming House Armenia
+### Pet Space
 
-- <i class="fa-brands fa-instagram"></i> [groominghousearmenia](https://www.instagram.com/groominghousearmenia/)
-- 📍 [проспект Аршакуняц, 2](https://yandex.com/maps/org/235700776961/) (возле цирка)
+- <i class="fa-brands fa-instagram"></i> [petspace.yvn](https://www.instagram.com/petspace.yvn/)
+- 📍 [ул. Аргишти, 15](https://yandex.ru/maps/org/pet_space/39548521545/)
 - **Рекомендуется автором гайда как лучший салон груминга**
+- 📞 [+374 93 52 85 99](tel:+37493528599) · [Онлайн-запись на груминг](https://dikidi.net/1537540?p=0.pi)
+- В салоне есть [дневная и длительная передержка](services.md#pet-space) и [зоотакси](zootaxi.md).
 - Любой груминг и полный спектр уходовых процедур для всех пород собак и кошек
 - Бережный fear-free груминг, адаптация тревожных собак и приучение щенков
 - Индивидуальный уход и стрижка когтей собакам, которые не даются другим мастерам
 - Экспресс-линька и гигиенический комплекс
 - Зоотовары
 
-#### Работают мастера:
+#### Грумеры
 
-- <i class="fa-brands fa-telegram"></i> [p_karpenko](https://t.me/p_karpenko) &nbsp; <i class="fa-brands fa-instagram"></i> [polly_grooming](https://www.instagram.com/polly_grooming/)<br><small>🏆 Полина — один из ведущих экспертов по бережному fear-free грумингу в Ереване.</small>
-- <i class="fa-brands fa-telegram"></i> [trexianaa](https://t.me/trexianaa) &nbsp; <i class="fa-brands fa-instagram"></i> [trexianaa.x.grooming](https://www.instagram.com/trexianaa.x.grooming/)<br><small>Анна — мастер по бережному вычесу и стрижке когтей сложным собакам.</small>
-- <i class="fa-brands fa-instagram"></i> [finya_grooming](https://www.instagram.com/finya_grooming/) (Ирина)
-- Мастер Лиза
+- Полина Карпенко · <i class="fa-brands fa-telegram"></i> [p_karpenko](https://t.me/p_karpenko) &nbsp; <i class="fa-brands fa-instagram"></i> [polly_grooming](https://www.instagram.com/polly_grooming/)<br><small>По нашему мнению один из лучших грумеров Еревана.</small>
+- Аня · <i class="fa-brands fa-telegram"></i> [trexianaa](https://t.me/trexianaa) &nbsp; <i class="fa-brands fa-instagram"></i> [trexianaa.x.grooming](https://www.instagram.com/trexianaa.x.grooming/)<br><small>Бережно вычёсывает шерсть и стрижёт когти собакам, которым трудно даются эти процедуры.</small>
+- Саша · <i class="fa-brands fa-instagram"></i> [alex.groomer_yerevan](https://www.instagram.com/alex.groomer_yerevan/)<br><small>В [отзывах на Яндекс.Картах](https://yandex.ru/maps/org/pet_space/39548521545/reviews/) хвалят её стрижки и бережное отношение к собакам.</small>
 
 </div>
 <div class="card">
@@ -103,6 +104,16 @@ use_map: true
 #### Работают мастера:
 
 - <i class="fa-brands fa-instagram"></i> [nari.grooming](https://www.instagram.com/nari.grooming/) (Наринэ) — спокойный и внимательный мастер
+
+</div>
+<div class="card">
+
+### Grooming House Armenia
+
+- <i class="fa-brands fa-instagram"></i> [groominghousearmenia](https://www.instagram.com/groominghousearmenia/)
+- 📍 [проспект Аршакуняц, 2](https://yandex.com/maps/org/235700776961/) (возле цирка)
+- Экспресс-линька и гигиенический комплекс
+- Зоотовары
 
 </div>
 <div class="card">
