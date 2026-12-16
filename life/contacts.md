@@ -289,16 +289,22 @@ display_stale_warning: false
 </div>
 <div class="card">
 
-## Чаты по регионам
+## Чаты Ванадзора
 
 - 🔗 [Гид по Ванадзору](https://etonawa.notion.site/3332f9074e57803491e5f2449cdd8480)
-- 🔗 [Гид по Цахкадзору и Раздану](https://torpid-eucalyptus-9ff.notion.site/afb23df52ff9463eb620ee4fc910aa30)
-- <i class="fa-brands fa-telegram"></i> [Русскоязычный Ванадзор](https://t.me/ru_vanadzor_ru)
-- <i class="fa-brands fa-telegram"></i> [Барахолка Ванадзора](https://t.me/vanadzorbaraholka)
+- <i class="fa-brands fa-telegram"></i> [Чат Ванадзора](https://t.me/chatvanadzor) — основной городской чат
+- <i class="fa-brands fa-telegram"></i> [Барахолка Ванадзора](https://t.me/vanadzor_sale)
 - <i class="fa-brands fa-telegram"></i> [Ванадзор по темам](https://t.me/vanadzor_reloc)
+{: class="list-emoji"}
+
+</div>
+<div class="card">
+
+## Чаты по регионам
+
+- 🔗 [Гид по Цахкадзору и Раздану](https://torpid-eucalyptus-9ff.notion.site/afb23df52ff9463eb620ee4fc910aa30)
 - <i class="fa-brands fa-telegram"></i> [Life in Dilijan](https://t.me/lifeindilijan) — жизнь и события в Дилижане.
 - <i class="fa-brands fa-telegram"></i> [В Раздане](https://t.me/In_Hrazdan)
-- <i class="fa-brands fa-telegram"></i> [Переезд в Ванадзор](https://t.me/chatvanadzor)
 - <i class="fa-brands fa-telegram"></i> [Dilijan Care](https://t.me/Dilicare) встречи, инициативы, волонтерство и забота о городе 🌿
 - 🔗 [Дилижанский Notion](https://bit.ly/dilinotion) — полезные ссылки и материалы по жизни в Дилижане.
 - <i class="fa-brands fa-telegram"></i> [Русскоязычный Абовян](https://t.me/ruabovyan)
@@ -353,10 +359,8 @@ display_stale_warning: false
 
 - <i class="fa-brands fa-telegram"></i> [Специалисты Армения](https://t.me/Armeniaspecialists) — чат поиска специалистов: докторов, нянь, тренеров, фотографов, сантехников, парикмахеров и других.
 - 🔗 [Tun Service - Home Maintenance Services](https://www.tunservice.com/Eng/Tun-Service.html) — электрики, сантехники и мелкие работы по дому.
-- **+37491570954 Дмитрий** — электромонтажные, сантехнические, общестроительные работы. От «мастера на час» до ремонта комнаты, санузла (штукатурка, шпаклевка, обои, покраска, плитка, работа с гипсокартоном).
-- **+37491225549 Амбарцум** — водопроводчик. звоните по вопросам замены текущих труб, кранов, проблем с котлами и т.п.
 - **+37441129200 Денис** [@MicsicPicsic](https://t.me/MicsicPicsic) — мойка домашних кондиционеров, электрика, сантехника, ремонт и регулировка пластиковых окон.
-- **+37496647373 Юра** — сантехник. Профессионал, обычно занят на 2-3 дня вперёд.
+- <i class="fa-brands fa-telegram"></i> [@Armeniy7](https://t.me/Armeniy7) — мастер на все руки.
 
 ### Клининг и уборка квартир и домов
 
