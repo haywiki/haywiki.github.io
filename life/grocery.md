@@ -27,6 +27,7 @@ display_stale_warning: false
 - 🔗 [haleb.store](https://haleb.store/)
 - 🔗 [shop.arcolad.am](https://shop.arcolad.am/en)
 - 🔗 [berqahavaq.am](https://www.berqahavaq.am/en)
+- 🔗 [gyughihamuhot.com](https://gyughihamuhot.com/ru/) — магазин мяса «Гюхи Ам у От» с доставкой по Еревану.
 {: class="list-emoji"}
 
 ## Службы доставки еды и товаров
