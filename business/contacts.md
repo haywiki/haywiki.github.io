@@ -7,6 +7,7 @@ layout: page
 
 - [@NonDisclosureAgreement00001](https://t.me/NonDisclosureAgreement00001) — Георгий (компания **Legal and Tax Consulting Group LLC**). Полное юридическое и бухгалтерское сопровождение бизнеса, помощь в работе с банками. Хорошая репутация в сообществе.
 - **+37441213537 Виктор**, юрист. ИП, ООО, ВНЖ, паспорт, банковские счета.
+- **[Delta Consulting](https://deltaconsulting.am)** — регистрация ИП и ООО, открытие счетов, бухгалтерия и налоги, в том числе удаленно. Ереван, ул. Наири Зарьяна, 22а. Тел. и WhatsApp: +37494993536.
 
 [//]: # (- [@Armenia_business_integration]&#40;https://t.me/Armenia_business_integration&#41; — Акоб, юрист, помогает в открытии ИП и ООО, открытии счетов, )
 
