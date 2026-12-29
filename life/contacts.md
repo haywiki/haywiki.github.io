@@ -291,7 +291,7 @@ display_stale_warning: false
 
 ## Чаты Ванадзора
 
-- 🔗 [Гид по Ванадзору](https://etonawa.notion.site/3332f9074e57803491e5f2449cdd8480)
+- 🔗 [Гид по Ванадзору](https://vanadzorguide.pages.dev/)
 - <i class="fa-brands fa-telegram"></i> [Чат Ванадзора](https://t.me/chatvanadzor) — основной городской чат
 - <i class="fa-brands fa-telegram"></i> [Барахолка Ванадзора](https://t.me/vanadzor_sale)
 - <i class="fa-brands fa-telegram"></i> [Ванадзор по темам](https://t.me/vanadzor_reloc)
